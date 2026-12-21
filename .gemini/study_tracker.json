@@ -1,0 +1,21 @@
+{
+  "startDate": "2026-10-30",
+  "dailyTargetHours": 1.0,
+  "trackHours": 24.68,
+  "practiceHours": 14.0,
+  "lastUpdated": "2026-12-19",
+  "history": [
+    { "date": "2026-11-03", "trackHours": 1.5, "practiceHours": 0.0, "note": "Sessão inicial" },
+    { "date": "2026-11-10", "trackHours": 1.5, "practiceHours": 0.0, "note": "Linux / Instalação" },
+    { "date": "2026-11-20", "trackHours": 1.0, "practiceHours": 0.0, "note": "Linux / AWS" },
+    { "date": "2026-11-22", "trackHours": 5.27, "practiceHours": 0.0, "note": "Usuários, Cibersegurança, SOs (~5h16m)" },
+    { "date": "2026-11-23", "trackHours": 0.0, "practiceHours": 6.0, "note": "Configuração e atualização de VMs (WinXP, Win10) na madrugada/manhã" },
+    { "date": "2026-11-24", "trackHours": 1.16, "practiceHours": 0.0, "note": "Fundamentos de Redes de Computadores (21:38 às 22:48 = 1h10m)" },
+    { "date": "2026-12-01", "trackHours": 1.53, "practiceHours": 0.0, "note": "Deep Web e Anonimização (estimado 20:08 às 21:40 = 1h32m). Próximo: Fundamentos de Pentest" },
+    { "date": "2026-12-08", "trackHours": 2.53, "practiceHours": 0.0, "note": "Fundamentos de Pentest (21:21 às 23:13 = 1h52m) + Engenharia Social (23:13 às 23:53 = 40m). Total hoje: 2h32m. Próximo: Varreduras de Rede" },
+    { "date": "2026-12-09", "trackHours": 1.35, "practiceHours": 0.0, "note": "Varreduras de Rede (44m) + Enumeração (26m) + Intro Projeto Brute Force Medusa/Kali (11m). Total hoje: 1h21m (21:08 às 22:29). Próximo: Lab Projeto Brute Force com Medusa e Kali Linux" },
+    { "date": "2026-12-16", "trackHours": 4.3, "practiceHours": 0.0, "note": "Lab Brute Force com Medusa e Kali Linux (4h00m informadas + 18m de 19:19 às 19:37 = 4h18m)" },
+    { "date": "2026-12-18", "trackHours": 0.0, "practiceHours": 8.0, "note": "Entrega do primeiro projeto (Simulação de Ataques de Força Bruta com Medusa e Kali Linux)" },
+    { "date": "2026-12-19", "trackHours": 4.53, "practiceHours": 0.0, "note": "Conclusão da etapa anterior + início de Pós-Exploração (100% trilha, configurando VM Windows 7 em paralelo; 13:00 às 19:32 - 2h00m pausa = 4h32m). Pausa iniciada às 19:32" }
+  ]
+}

